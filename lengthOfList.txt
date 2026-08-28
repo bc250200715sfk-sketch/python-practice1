@@ -1,0 +1,8 @@
+cities = ['karachi', 'lahore','peshawar', 'kpk', 'sindh','islamabad']
+heros = ['abid', ' hani','gola', 'kang','song']
+
+def print_len(list):
+    print(len(list))
+
+print(len(cities))
+print(len(heros))    
